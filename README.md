@@ -22,7 +22,7 @@ Embark on an epic journey, learn what the state of the Galaxy is, gather clues t
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com<your-username>/coreward-odyssey.git
+   git clone https://github.com/Quant0mas/coreward-odyssey.git
    cd coreward-odyssey
    ```
 2. Follow the platform-specific build instructions in the `BUILDING.md` / `CMakeLists.txt` files to compile the client and server binaries.
@@ -35,7 +35,7 @@ Coreward Odyssey requires an *OpenGL 2.1* capable graphic card and a display wit
 
 **Coreward Odyssey** is derived from **[FreeOrion](https://freeorion.org)** (originally created and maintained by the FreeOrion Project contributors). All upstream code, artwork, audio, and scripting contributions remain credited to their respective original authors.
 
-* **Upstream Repository:** https://github.com
+* **Upstream Repository:** https://github.com/freeorion/freeorion
 * **Modifications:** Rebranded and modified by the *Coreward Odyssey* maintainers to introduce a new narrative setting, gameplay changes, and extensions.
 
 ## License
