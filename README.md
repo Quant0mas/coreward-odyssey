@@ -1,178 +1,49 @@
-<p align="center">
- <img alt="" src="./default/data/art/logo.png" width=500 align="center">
-</p>
+# Coreward Odyssey: A FreeOrion Fork
 
-<p align="center">
-    <a href="https://github.com/freeorion/freeorion/releases">
-        <img src="https://img.shields.io/github/v/tag/freeorion/freeorion"
-            alt="Tag"></a>
-    <a href="https://sourceforge.net/projects/freeorion/">
-        <img src="https://img.shields.io/sourceforge/platform/freeorion"
-            alt="Tag"></a>
-    <a href="https://github.com/freeorion/freeorion/graphs/contributors" >
-        <img src="https://img.shields.io/github/contributors/freeorion/freeorion" alt="Contributors" /></a>
-    <a href="https://github.com/freeorion/freeorion/graphs/commit-activity">
-        <img src="https://img.shields.io/github/commit-activity/m/freeorion/freeorion"  alt="Activity" /></a>
-    <a href="https://github.com/freeorion/freeorion/actions/workflows/build_on_master.yml?query=event%3Apush+branch=master">
-        <img src="https://github.com/freeorion/freeorion/actions/workflows/build_on_master.yml/badge.svg?event=push&amp;branch=master" alt="CI status" /></a>
-</p>
-<p align="center">
-    <a href="https://twitter.com/intent/follow?screen_name=Freeorion">
-        <img src="https://img.shields.io/twitter/follow/Freeorion?style=social&logo=twitter" alt="follow on Twitter"></a>
-    <a href="https://fosstodon.org/@freeorion">
-        <img src="https://img.shields.io/mastodon/follow/113905657321190683?domain=fosstodon.org&style=social" alt="Mastodon Follow"/></a>
-</p>
+**Coreward Odyssey** is an independently maintained fork and total conversion of the open-source 4X space strategy game [FreeOrion](https://github.com).
 
-FreeOrion
-=========
+## Premise
 
-FreeOrion is a free, Open Source, turn-based space empire and galactic conquest
-computer game.
+Humankind has reached a crossroads in the middle of the 21st century. Earth has seen devastating changes: climate change happened more quickly and far more severely than expected, resources are scarce, and civilization is in decline. Yet the Chinese maintain space exploration, and one of their research vessels has discovered a major artifact orbiting Uranus. It contains clues about an ancient past and a destination deep in the Galaxy.
 
-FreeOrion is inspired by the tradition of the Master of Orion games, but does
-not try to be a clone or remake of that series or any other game.  It builds
-on the classic *4X* (eXplore, eXpand, eXploit and eXterminate) model.
+Embark on an epic journey, learn what the state of the Galaxy is, gather clues to your ancestors' origin, and try against all odds to safeguard your species.
 
-By adding scripting capabilities to the game engine the FreeOrion project aims
-to give the community an easy way to customize the game mechanics and
-presentation to create a living, breathing universe in a *grand campaign* model.
+## Key Features & Changes from Upstream
 
+* **Narrative-Driven 4X Progression:** Play through humanity's desperate outward and coreward expedition, uncovering clues and ancient mysteries along the way.
+* **Custom Content & Mechanics:** Multiple map layers (galaxy and local sectors), exploration mechanics, different tech trees & ship designs, modifications how colonies and bases work
+* **Independent Save & Config Paths:** Uses separate user directories (`coreward-odyssey`) so your saves and settings will not conflict with an existing FreeOrion installation.
 
-Requirements
-------------
+## Building & Running
 
-FreeOrion requires an *OpenGL 2.1* capable graphic card and a display with a
-suggested minimum resolution of at least *1280x800*.
+> **Development Status:** *Coreward Odyssey* is currently undergoing active refactoring and is **not recommended for play yet**. Mechanics, content, and save formats are in flux, and the rebranding from FreeOrion has not yet been propagated to all parts of the UI, binaries, and codebase.
 
-Recent releases of FreeOrion require at least *Windows 8.1* or later,
-*macOS 10.12* or later or any reasonably recent Linux distribution on x86
-compatible processors, such as *Ubuntu 20.04 or 22.10*.  Other operating
-systems and architectures have reported to be working by users, but are not
-actively supported by the FreeOrion project.
+*Coreward Odyssey* uses the same CMake build system and dependencies as upstream FreeOrion.
 
+1. Clone the repository:
+   ```bash
+   git clone https://github.com<your-username>/coreward-odyssey.git
+   cd coreward-odyssey
+   ```
+2. Follow the platform-specific build instructions in the `BUILDING.md` / `CMakeLists.txt` files to compile the client and server binaries.
 
-Download
---------
+## Requirements
 
-[FreeOrion Stable Releases] are the recommended way to play FreeOrion.  Stable
-Releases can be obtained as native installer binaries for Windows and Mac OSX
-or as source releases for Linux and other UNIX-ish platforms from GitHub.
+Coreward Odyssey requires an *OpenGL 2.1* capable graphic card and a display with a suggested minimum resolution of at least *1280x800*. *Windows 8.1* or later, *macOS 10.12* or later or any reasonably recent Linux distribution on x86 compatible processors, such as *Ubuntu 20.04 or 22.10*. 
 
-Some Linux distributions like Fedora, Debian and Arch provide packages of
-FreeOrion. Alternatively, FreeOrion is also available on [Flathub].
+## Credits & Upstream Attribution
 
-[FreeOrion Weekly Releases] are in-development releases intended for enthusiasts
-and testers, who want to track or contribute to the development.  Weekly
-Releases can be obtained as native installer binaries for Windows and Mac OSX
-from Sourceforge.
+**Coreward Odyssey** is derived from **[FreeOrion](https://freeorion.org)** (originally created and maintained by the FreeOrion Project contributors). All upstream code, artwork, audio, and scripting contributions remain credited to their respective original authors.
 
+* **Upstream Repository:** https://github.com
+* **Modifications:** Rebranded and modified by the *Coreward Odyssey* maintainers to introduce a new narrative setting, gameplay changes, and extensions.
 
-Install
--------
+## License
 
-For Windows, execute the native installer binary and follow the on-screen
-instructions of the installer to install FreeOrion.
+In accordance with the upstream project's licensing:
 
-For Mac OSX, open the downloaded DMG file and copy the contained FreeOrion
-application to your system Applications folder by Drag and Drop.
+* **Engine & Source Code:** Licensed under the **GNU General Public License v2.0 (GPL-2.0)**. See `COPYING` or `LICENSE` for details.
+* **Game Content, Artwork, Audio & Text:** Licensed under the **Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)** license (with game scripts also under GPL-2.0).
 
-For Linux or other from-source installations, refer to the
-[Build Instructions](BUILD.md).
+All derivative work in this repository is distributed under these same terms.
 
-Various Linux distributions provide the stable release of FreeOrion in
-a prebuilt way.  Usually you can install those packages by either using
-a graphical package manager and searching for *FreeOrion* or by installing the
-packages via the command line.
-
-  * [Debian package] stable release: `# apt-get install freeorion`
-  * [Ubuntu package] stable release: `# apt-get install freeorion`
-  * [Fedora package] stable release: `# dnf install freeorion`
-  * [Gentoo package] stable release: `# emerge games-strategy/freeorion`
-  * [Void package] stable release: `# xbps-install freeorion`
-  * [ArchLinux package] stable release: `# pacman -S freeorion`
-  * [openSUSE package] stable release: `# zypper in freeorion`
-
-To install FreeOrion from Flathub, follow the instructions to [install Flatpak
-and Flathub] and then install [FreeOrion][Flathub].
-
-
-### Directories
-
-* install directory  
-The location of this README.md file, called `<install_dir>` below.
-* config - game settings  
-Called `<config_dir>` below.  
-    * linux  
-`$XDG_CONFIG_HOME/freeorion` which defaults to `~/.config/freeorion`  
-    * OSX  
-`$HOME/Library/Application Support/FreeOrion/` which defaults to `~/Library/Application Support/FreeOrion/`  
-    * Windows  
-`$APPDATA\FreeOrion`  
-* data - local user data, saved games, log files  
-Called `<data_dir>` below.  
-    * linux  
-`$XDG_DATA_HOME/freeorion` which defaults to `~/.config/freeorion`  
-    * OSX  
-`$HOME/Library/Application Support/FreeOrion/` which defaults to `~/Library/Application Support/FreeOrion/`  
-    * Windows  
-`$APPDATA\FreeOrion`  
-* resource directory - audio, visual and textual UI content, python scripts  
-Called `<resource_dir>` below.  
-`<install_dir>/default/`  
-`<resource_dir>` can be redirected in `<config_dir>/config.xml` or `<config_dir>/persistent_config.xml`  
-* stringtables - translation indices for various languages  
-    `<resource_dir>/stringtables/`  
-* scripting - FreeOrion Content Scripts (FOCS) describing game content (tech, species etc.)  
-    `<resource_dir>/scripting/`  
-* AI - AI for computer controlled empires  
-    `<resource_dir>/python/AI`  
-
-Contact and Getting Help
-------------------------
-
-Visit the [FreeOrion Homepage] to learn more about the project.  Also you can
-get in touch with the FreeOrion developers and join the community in the
-[FreeOrion Forum].
-
-
-Contribute
-----------
-
-The FreeOrion project encourages anybody to contribute to FreeOrion. For more
-details please see the [Contribution Guidelines](CONTRIBUTING.md).
-
-
-License
--------
-
-The FreeOrion *source code* is licensed under the terms of [GPL v2],
-*game assets* are licensed under the terms of [CC-BY-SA-3.0] and *game content
-scripts* are licensed under the terms of both [GPL v2] and [CC-BY-SA-3.0].
-For more details please see the [License File](default/COPYING).
-
-Additional to the immediate project sources, the FreeOrion source tree bundles
-some third party projects or assets which may be also licensed under different
-terms than the FreeOrion project.  For more details please consult the
-accompanying license file.
-
-  * *GiGi* library located within the `GG/` directory.
-  * *Roboto* font located within the `default/data/fonts/` directory.
-  * *DejaVuSans* located within the `default/data/fonts/` directory.
-
-
-[FreeOrion Homepage]: http://www.freeorion.org/
-[FreeOrion Forum]: http://www.freeorion.org/forum/
-[FreeOrion Stable Releases]: https://github.com/freeorion/freeorion/releases
-[FreeOrion Weekly Releases]: https://sourceforge.net/projects/freeorion/files/FreeOrion/Test/
-[Flathub]: https://flathub.org/apps/details/org.freeorion.FreeOrion
-[install Flatpak and Flathub]: https://flatpak.org/setup/
-[FreeOrion Development]: https://github.com/freeorion/freeorion
-[Debian Package]: https://packages.debian.org/source/sid/freeorion
-[Ubuntu Package]: https://launchpad.net/ubuntu/+source/freeorion
-[Fedora Package]: https://apps.fedoraproject.org/packages/freeorion
-[Gentoo package]: https://packages.gentoo.org/packages/games-strategy/freeorion
-[openSUSE Package]: https://build.opensuse.org/package/show/games/freeorion
-[Void package]: https://github.com/voidlinux/void-packages/tree/master/srcpkgs/freeorion
-[ArchLinux Package]: https://archlinux.org/packages/extra/x86_64/freeorion/
-[GPL v2]: https://www.gnu.org/licenses/gpl-2.0.txt
-[CC-BY-SA-3.0]: https://creativecommons.org/licenses/by-sa/3.0/legalcode
