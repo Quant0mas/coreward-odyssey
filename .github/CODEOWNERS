@@ -1,8 +1,4 @@
-# Translation stringtables
-ru.txt @Cjkjvfnby @o01eg
+# Coreward Odyssey Maintainers
+# Default owner for everything in the repository
+* @Quant0mas
 
-# Tool for stringtables check
-st-tool.py @Cjkjvfnby
-
-# all AI
-/default/python @Cjkjvfnby
