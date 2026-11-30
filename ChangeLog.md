@@ -1,7 +1,20 @@
 Changelog
 ========
 
-Notable changes to the FreeOrion project will be documented in this file.
+Notable changes to the Coreward Odyssey project will be documented in this file.
+
+# Coreward Odyssey: A FreeOrion Fork
+
+## 2026-11-30 — Fork Initialization & Refactoring Start
+
+* **Project Fork & Rebrand:** Forked from upstream [FreeOrion](https://github.com) as **Coreward Odyssey** (`Quant0mas/coreward-odyssey`).
+* **New Setting & Premise:** Established the mid-21st-century Earth crisis and Uranus artifact expedition narrative framework.
+* **Repository Metadata:** Updated `README.md`, `CONTRIBUTING.md`, and `.github/CODEOWNERS` to reflect independent maintainership (`@Quant0mas`).
+* **Refactoring Phase:** Began architectural and content refactoring toward *Coreward Odyssey* gameplay mechanics (currently in development and not yet recommended for regular play).
+
+---
+
+# Upstream FreeOrion ChangeLog
 
 [v0.5.1.2] - 2026-02-26
 ---------------
